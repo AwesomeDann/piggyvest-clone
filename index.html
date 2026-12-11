@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="style.css" />
+        <title>piggyvest</title>
+    </head>
+    <body>
+        <!-- .page cuts off anything that pokes past the right edge of the screen
+             (like the card hanging off the photo), so the page can't scroll sideways -->
+        <div class="page">
+                <!-- The navbar sits directly inside .page (which wraps the whole site),
+                     so position: sticky keeps it at the top of the screen all the way
+                     down to the footer. It also has the .container class for its width. -->
+                <nav class="navbar container" id="navbar">
+                    <a href="index.html" class="logo">
+                        <img src="images/piggyvest-logo.png" alt="Piggyvest logo" />
+                    </a>
+
+                    <!-- Hamburger button: only visible on small screens -->
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                    <!-- Links + buttons: a row on desktop, a drop-down panel on mobile -->
+                    <div class="nav-menu" id="nav-menu">
+                        <ul>
+                            <li><a href="#">Save <span class="chevron"></span></a></li>
+                            <li><a href="#">Invest</a></li>
+                            <li><a href="#">Stories</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Resources <span class="chevron"></span></a></li>
+                        </ul>
+
+                        <div class="nav-btn">
+                            <button class="nav-btn1">Create free account</button>
+
+                            <button class="nav-btn2">Sign in</button>
+                        </div>
+                    </div>
+                </nav>
+        <div class="container">
+
+            <section class="nav">
+                <section class="header">
+                    <h1>
+                        The better
+                        <!-- "nowrap" keeps "way" and the flower together on one line -->
+                        <span class="nowrap">way <img src="images/image_14.svg" alt="" class="hero-flower" /></span>
+                        <!-- line break that only works on tablets and phones (see style.css) -->
+                        <br class="mobile-break" />
+                        to save and invest.
+                    </h1>
+
+                    <div class="header-div">
+                        <p>
+                            Piggyvest helps over 6 million customers achieve their financial goals
+                            by helping them save and invest with ease.
+                        </p>
+
+                        <div id="header-btn">
+                            <button class="header-btn" id="header-btn1">
+                                <img src="images/apple.svg" alt="" class="header-img" />
+                                Get on iPhone
+                            </button>
+
+                            <button class="header-btn" id="header-btn2">
+                                <img src="images/google-play.png" alt="" class="header-img"/>
+                                Get on Android
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- The cards are positioned inside this box, so they move with the image -->
+                <div class="header-visual">
+                    <img src="images/headerBGhome-9c6bf21c25fa09992d4dffc8395557b0.avif" alt="Smiling Piggyvest customer" class="headerBG">
+                    <img src="images/cardOne-0d5bf39a8b3858c9b34b63de95ebc501.png" alt="House Money: My House Rent, plus 80,000 naira" class="cardOne">
+                    <img src="images/cardTwo-0e3c5d0fff861b86c3beef74d3c312e8.png" alt="Savings card" class="cardTwo">
+                    <img src="images/CardThree-5db989b5b11e2dec7f5f7a935a450fba.png" alt="Savings card" class="cardThree">
+                </div>
+
+                <div class="security">
+                    <!-- green flower (spins) with the lock on top (stays still) -->
+                    <div class="security-icon">
+                        <img src="images/image_21.svg" alt="" class="security-flower" />
+                        <img src="images/image_22.svg" alt="" class="security-lock" />
+                    </div>
+
+                    <article>
+                        <h3>
+                        Your security is our priority
+                        </h3>
+
+                        <p>
+                            Piggyvest uses the highest level of internet security, and it is secured by 256-bit SSL security encryption to ensure that your information is completely protected from fraud
+                        </p>
+                    </article>
+
+                    <a href="#" class="security-btn">
+                        More on our security measures
+                        <span class="chevron-right"></span>
+                    </a>
+                </div>
+
+            </section>
+        </div> <!-- end .container (navbar + hero) -->
+
+        <!-- Full-width section: the white background runs edge to edge,
+             and the .container inside keeps the text lined up with the rest of the page -->
+        <section class="why-piggyvest">
+            <div class="container">
+                <p class="why-p1">
+                    Why Piggyvest?
+                </p>
+
+                <!-- the <br class="mobile-break"> line breaks only work on tablets/phones -->
+                <h2>
+                    Many ways to build your <br class="mobile-break" />savings
+                </h2>
+
+                <p class="why-p2">
+                    Earn 12%–20% interest per annum when you save <br class="mobile-break" />with any of these Piggyvest plans.
+                </p>
+
+                <!-- Savings product cards -->
+                <div class="plans">
+                    <!-- The whole card is one link (like the original).
+                         .plan-visual holds two layers: the phone (shown normally)
+                         and the cloud card (bounces in when you hover the card). -->
+                    <a href="#" class="plan plan-piggybank">
+                        <img src="images/icon-piggybank.svg" alt="" class="plan-icon" />
+                        <h3>Automated Savings</h3>
+                        <p>Build a dedicated savings faster on your terms, automatically or manually.</p>
+                        <span class="plan-link">Learn more <span class="chevron-right"></span></span>
+
+                        <div class="plan-visual" aria-hidden="true">
+                            <!-- layer 1: phone (shown normally) -->
+                            <img src="images/plan-piggybank-phone.png" alt="" class="plan-phone" />
+                            <!-- layer 2: balance card on clouds (bounces in on hover) -->
+                            <img src="images/plan-piggybank-clouds.png" alt="" class="plan-clouds" />
+                        </div>
+                    </a>
+
+                    <a href="#" class="plan plan-safelock">
+                        <img src="images/icon-safelock.svg" alt="" class="plan-icon" />
+                        <h3>Fixed Savings</h3>
+                        <p>Lock money away for a fixed duration without having access to it until maturity.</p>
+                        <span class="plan-link">Learn more <span class="chevron-right"></span></span>
+
+                        <div class="plan-visual" aria-hidden="true">
+                            <img src="images/plan-safelock-phone.png" alt="" class="plan-phone" />
+                            <img src="images/plan-safelock-clouds.png" alt="" class="plan-clouds" />
+                        </div>
+                    </a>
+
+                    <a href="#" class="plan plan-target">
+                        <img src="images/icon-target.svg" alt="" class="plan-icon" />
+                        <h3>Goal-oriented Savings</h3>
+                        <p>Save towards multiple goals on your own or with a group.</p>
+                        <span class="plan-link">Learn more <span class="chevron-right"></span></span>
+
+                        <div class="plan-visual" aria-hidden="true">
+                            <img src="images/plan-target-phone.png" alt="" class="plan-phone" />
+                            <img src="images/plan-target-clouds.png" alt="" class="plan-clouds" />
+                        </div>
+                    </a>
+
+                    <a href="#" class="plan plan-flexnaira">
+                        <img src="images/icon-flexnaira.svg" alt="" class="plan-icon" />
+                        <h3>Emergency Savings</h3>
+                        <p>Save, transfer, manage, organise, and withdraw your money at any time.</p>
+                        <span class="plan-link">Learn more <span class="chevron-right"></span></span>
+
+                        <div class="plan-visual" aria-hidden="true">
+                            <img src="images/plan-flexnaira-phone.png" alt="" class="plan-phone" />
+                            <img src="images/plan-flexnaira-clouds.png" alt="" class="plan-clouds" />
+                        </div>
+                    </a>
+
+                    <a href="#" class="plan plan-flexdollar">
+                        <img src="images/icon-flexdollar.svg" alt="" class="plan-icon" />
+                        <h3>Dollar Savings</h3>
+                        <p>Save and grow your money in Dollars.</p>
+                        <span class="plan-link">Learn more <span class="chevron-right"></span></span>
+
+                        <div class="plan-visual" aria-hidden="true">
+                            <img src="images/plan-flexdollar-phone.png" alt="" class="plan-phone" />
+                            <img src="images/plan-flexdollar-clouds.png" alt="" class="plan-clouds" />
+                        </div>
+                    </a>
+
+                    <a href="#" class="plan plan-housemoney">
+                        <img src="images/icon-housemoney.svg" alt="" class="plan-icon" />
+                        <h3>Rent Savings</h3>
+                        <p>Plan for your rent and household expenses</p>
+                        <span class="plan-link">Learn more <span class="chevron-right"></span></span>
+
+                        <div class="plan-visual" aria-hidden="true">
+                            <img src="images/plan-housemoney-phone.png" alt="" class="plan-phone" />
+                            <img src="images/plan-housemoney-clouds.png" alt="" class="plan-clouds" />
+                        </div>
+                    </a>
+                </div>
+
+                <a href="#" class="rates-btn">
+                    View Interest Rates
+                    <span class="rates-plus" aria-hidden="true"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Dark section under the white one: its colour shows behind the
+             white section's rounded bottom corners. -->
+        <section class="dark-section">
+            <div class="container">
+                <div class="investify">
+                    <span class="investify-tag">
+                        <!-- small "trending up" arrow -->
+                        <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true">
+                            <path d="M1 11L7 5L11 9L19 1M19 1H13.5M19 1V6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Investify
+                    </span>
+
+                    <h2>
+                        Start investing <img src="images/icon-investify.svg" alt="" class="investify-icon" /> with as
+                        <!-- line break that only works on tablets and phones -->
+                        <br class="mobile-break" />
+                        little as ₦5,000
+                    </h2>
+
+                    <p>
+                        Investify offers pre-vetted, low-to-medium-risk investment opportunities with returns of up to 35%.
+                    </p>
+                </div>
+
+                <!-- Three feature cards: a row on desktop (runs off the right edge
+                     and scrolls sideways), stacked on phones.
+                     TODO: put each card's image inside its .invest-card-img box,
+                     e.g. <img src="images/....png" alt="" /> -->
+                <div class="invest-cards">
+                    <article class="invest-card">
+                        <!-- purple box with the three farm investments stacked in the middle -->
+                        <div class="invest-card-img invest-purple">
+                            <div class="farm-list">
+                                <img src="images/invest-rice.png" alt="Rice farm investment: 13% returns in 6 months, N5,000 per unit, 2743 investors" />
+                                <img src="images/invest-sweetpotato.png" alt="Sweet potato farm investment: 13% returns in 6 months, N5,000 per unit, 2743 investors" />
+                                <img src="images/invest-wheat.png" alt="Wheat farm investment: 13% returns in 6 months, N5,000 per unit, 2743 investors" />
+                            </div>
+                        </div>
+                        <h3>Flexible investment options</h3>
+                        <p>Choose from a variety of plans designed to fit your financial goals, whether you prefer short-term gains or long-term growth.</p>
+                    </article>
+
+                    <article class="invest-card">
+                        <div class="invest-card-img invest-mint">
+                            <img src="images/invest-returns.png" alt="35.00% returns" class="invest-full" />
+                        </div>
+                        <h3>Competitive returns</h3>
+                        <p>Benefit from high-yield investment opportunities that maximise your returns, helping you reach your financial targets faster.</p>
+                    </article>
+
+                    <article class="invest-card">
+                        <!-- app screen that starts near the top and is cut off by the card's bottom edge -->
+                        <div class="invest-card-img invest-orange">
+                            <img src="images/invest-debt-notes.png" alt="Corporate Debt Notes Series XLIV by Pv Capital, ₦5,236.85 per unit" class="debt-screen" />
+                        </div>
+                        <h3>Expertly curated investments</h3>
+                        <p>Invest in carefully selected portfolios managed by experts to optimise your returns with minimal risk.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Saver of the Month video: the top of the video overlaps the dark
+             section above; flowers peek out from behind (and in front of) it -->
+        <section class="saver">
+            <div class="container">
+                <div class="saver-video" id="saver-video">
+                    <!-- behind the video -->
+                    <img src="images/saver-flower-yellow.png" alt="" class="saver-flower saver-yellow" />
+                    <img src="images/saver-bow-pink.png" alt="" class="saver-flower saver-pink" />
+
+                    <!-- the YouTube video (the thumbnail shows while it loads) -->
+                    <div class="saver-frame">
+                        <!-- enablejsapi=1 lets script.js tell the video to play;
+                             mute=1 is required by browsers for a video to start by itself;
+                             cc_load_policy=1 shows captions, like the original -->
+                        <iframe
+                            id="saver-iframe"
+                            src="https://www.youtube.com/embed/5MJVj5h4uoU?enablejsapi=1&mute=1&playsinline=1&cc_load_policy=1&rel=0"
+                            title="Saver of the Month | &quot;Being a First Child Affected Me Financially&quot;"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen></iframe>
+                    </div>
+
+                    <!-- in front of the video's top-right corner -->
+                    <img src="images/saver-flower-blue.png" alt="" class="saver-flower saver-blue" />
+                </div>
+
+                <div class="saver-text">
+                    <h2>Meet our <br />Saver of the Month</h2>
+                    <p>
+                        Every month, we put the spotlight on one saver. We ask them about their
+                        savings culture and how Piggyvest has helped them achieve their goals.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Piggyvest OpenHouse: light card on a dark background -->
+        <section class="openhouse">
+            <div class="container">
+                <!-- dotted outline around the card; the card tilts inside it on hover -->
+                <div class="openhouse-frame">
+                <div class="openhouse-card">
+                    <!-- crowd photo on clouds, touching the card's left edge -->
+                    <img src="images/openhouse-photo.png" alt="Piggyvest users at the OpenHouse community town-hall" class="openhouse-photo" />
+
+                    <div class="openhouse-text">
+                        <h2>
+                            <img src="images/openhouse-title.png" alt="Piggyvest OpenHouse" class="openhouse-title" />
+                        </h2>
+                        <p>
+                            Piggyvest OpenHouse is an annual community town-hall where we connect with our users,
+                            share product updates, answer questions, play games, and receive real-time feedback on our products.
+                        </p>
+                        <a href="#" class="openhouse-btn">
+                            Learn More
+                            <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                                <path d="M1 6H15M15 6L10 1M15 6L10 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                </div> <!-- end .openhouse-frame -->
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <!-- the <br class="desktop-break"> only breaks the line on desktop -->
+                <h2>Join over 6 million people who <br class="desktop-break" />save and invest with us</h2>
+
+                <!-- 3 columns; the 4th card sits under the middle one -->
+                <div class="testimonial-grid">
+                    <figure class="testimonial">
+                        <img src="images/testimonial-ezinne.jpg" alt="" class="testimonial-avatar" />
+                        <blockquote>Hi lovelies, my name is Ezinne. I came to know about piggy vest from a very close friend of mine, wh...</blockquote>
+                        <figcaption>— Ezinne B</figcaption>
+                    </figure>
+
+                    <figure class="testimonial">
+                        <img src="images/testimonial-faousiyah.jpg" alt="" class="testimonial-avatar" />
+                        <blockquote>They help me to have extra savings apart from my bank account and it's easy and trusted</blockquote>
+                        <figcaption>— Faousiyah A</figcaption>
+                    </figure>
+
+                    <figure class="testimonial">
+                        <img src="images/testimonial-christianah.jpg" alt="" class="testimonial-avatar" />
+                        <blockquote>I saw the Piggyvest advertisement on BBNaija show 2022 and checked the website. I was looking for so...</blockquote>
+                        <figcaption>— Christianah I</figcaption>
+                    </figure>
+
+                    <figure class="testimonial testimonial-middle">
+                        <img src="images/testimonial-ogbonna.jpg" alt="" class="testimonial-avatar" />
+                        <blockquote>Piggy vest has helped me learn how to save money and they also give an interest per annum</blockquote>
+                        <figcaption>— Ogbonna M</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- "As featured in" bar: sits half on the light section above,
+             half on the dark section below -->
+        <section class="featured">
+            <div class="container">
+                <div class="featured-bar">
+                    <p>As featured in</p>
+                    <img src="images/featured-techcabal.png" alt="TechCabal" class="logo-techcabal" />
+                    <img src="images/featured-cnbc.png" alt="CNBC" class="logo-cnbc" />
+                    <img src="images/featured-techcrunch.png" alt="TechCrunch" class="logo-techcrunch" />
+                    <img src="images/featured-pymnts.png" alt="PYMNTS" class="logo-pymnts" />
+                    <img src="images/featured-fastcompany.png" alt="Fast Company" class="logo-fastcompany" />
+                    <img src="images/featured-cio.png" alt="CIO" class="logo-cio" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Download Piggyvest today -->
+        <section class="download">
+            <!-- big shapes at the left and right edges of the screen (desktop only).
+                 Each image is used as a stencil (CSS mask) so the colour can
+                 fade from one to the next - see section 13 in style.css -->
+            <div class="download-shape download-green" aria-hidden="true"></div>
+            <div class="download-shape download-pink" aria-hidden="true"></div>
+
+            <div class="container download-content">
+                <img src="images/piggyvest-app-icon.webp" alt="Piggyvest app icon" class="download-icon" />
+                <h2>Download <br />Piggyvest today.</h2>
+
+                <!-- the two buttons sit inside a thin dotted outline -->
+                <div class="download-btns">
+                    <a href="#" class="download-btn download-ios">
+                        <img src="images/apple.svg" alt="" />
+                        Get on iPhone
+                    </a>
+                    <a href="#" class="download-btn download-android">
+                        <img src="images/google-play-icon.png" alt="" />
+                        Get on Android
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-grid">
+                <!-- logo, tagline and the NDPA audit badge -->
+                <div class="footer-col footer-brand">
+                    <div>
+                        <a href="index.html" class="footer-logo">
+                            <img src="images/piggy-logo-white.svg" alt="Piggyvest" />
+                        </a>
+                        <p class="footer-tagline">The better way to save and invest.</p>
+                    </div>
+                    <img src="images/footer-ndpa-badge.png" alt="Piggytech Global Limited - NDP Act, 2023 Audit: acknowledgement of statutory filing" class="footer-badge" />
+                </div>
+
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Flex Naira</a></li>
+                        <li><a href="#">Flex Dollar</a></li>
+                        <li><a href="#">HouseMoney</a></li>
+                        <li><a href="#">Investify</a></li>
+                        <li><a href="#">PiggyBank</a></li>
+                        <li><a href="#">SafeLock</a></li>
+                        <li><a href="#">Target Savings</a></li>
+                        <li><a href="#">Piggyvest Kids</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Grownups</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                        <li class="footer-two-line"><a href="#">Piggyvest <br />Savings Report</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">IMS Policy</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Report a Vulnerability</a></li>
+                    </ul>
+                </div>
+
+                <!-- social icons and contact details -->
+                <div class="footer-col footer-contact">
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><img src="images/footer-facebook.png" alt="" /></a>
+                        <a href="#" aria-label="Instagram"><img src="images/footer-instagram.png" alt="" /></a>
+                        <a href="#" aria-label="X (Twitter)"><img src="images/footer-x.png" alt="" /></a>
+                        <a href="#" aria-label="TikTok"><img src="images/footer-tiktok.png" alt="" /></a>
+                        <a href="#" aria-label="YouTube"><img src="images/footer-youtube.png" alt="" /></a>
+                    </div>
+                    <address>
+                        <p class="footer-address">Tesmot house, Abdulrahman Okene close, Victoria Island, Lagos, Nigeria.</p>
+                        <p><a href="mailto:contact@piggyvest.com">contact@piggyvest.com</a></p>
+                        <p><a href="tel:+2347009339339">+234 7009 339 339</a></p>
+                    </address>
+                </div>
+            </div>
+        </footer>
+        </div> <!-- end .page -->
+
+        <script src="script.js"></script>
+    </body>
+</html>

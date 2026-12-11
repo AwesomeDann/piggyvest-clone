@@ -1,0 +1,16 @@
+<svg width="56" height="40" viewBox="8 12 28.08 19.94" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2224_18105)">
+<rect x="8" y="12" width="28.0788" height="19.94" rx="3.25551" fill="#FFB8FF"/>
+<circle cx="15.6296" cy="23.5949" r="1.83122" stroke="#6624CE" stroke-width="1.83122"/>
+<circle cx="22.0398" cy="21.7678" r="1.83122" stroke="#6624CE" stroke-width="1.83122"/>
+<circle cx="28.448" cy="17.1875" r="1.83122" stroke="#6624CE" stroke-width="1.83122"/>
+<path d="M15.6299 28.1766C16.6411 28.1767 17.4609 28.9964 17.4609 30.0077V31.8387H13.7988V30.0077C13.7988 28.9963 14.6185 28.1766 15.6299 28.1766Z" fill="white" stroke="white" stroke-width="1.83122"/>
+<path d="M22.04 26.3445C23.0513 26.3446 23.8711 27.1643 23.8711 28.1755V31.8376H20.209V28.1755C20.209 27.1642 21.0287 26.3445 22.04 26.3445Z" fill="white" stroke="white" stroke-width="1.83122"/>
+<path d="M28.4482 21.7641C29.4595 21.7643 30.2793 22.5839 30.2793 23.5952V31.8354H26.6172V23.5952C26.6172 22.5838 27.4369 21.7641 28.4482 21.7641Z" fill="white" stroke="white" stroke-width="1.83122"/>
+</g>
+<defs>
+<clipPath id="clip0_2224_18105">
+<rect x="8" y="12" width="28.0788" height="19.94" rx="3.25551" fill="white"/>
+</clipPath>
+</defs>
+</svg>
